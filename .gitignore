@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated reports
+reports/*.csv
+reports/*.txt
+
+# Local launcher
+Start AERO GUARD AI.command
+
+# Ignore generated run files but allow the trained model
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/aero_guard_experiment/
+runs/detect/aero_guard_experiment/*
+!runs/detect/aero_guard_experiment/weights/
+runs/detect/aero_guard_experiment/weights/*
+!runs/detect/aero_guard_experiment/weights/best.pt
+
+# Dataset and sample images
+data/dataset/
+data/images/
+data/yolov8n.pt
+
+# Generated prediction outputs
+runs/detect/predict*/
