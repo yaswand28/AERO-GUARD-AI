@@ -43,3 +43,17 @@ data/yolov8n.pt
 
 # Generated prediction outputs
 runs/detect/predict*/
+# macOS files
+.DS_Store
+**/.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and training artifacts
+.pytest_cache/

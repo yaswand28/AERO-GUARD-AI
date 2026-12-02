@@ -19,7 +19,7 @@ def main():
     print("Validation path:", config.get("val"))
 
     print("\nStarting YOLO model setup...")
-    model = YOLO("yolov8n.pt")
+    model = YOLO(str(PROJECT_DIR / "data" / "yolov8n.pt"))
 
     model.train(
         data=str(DATA_YAML),
